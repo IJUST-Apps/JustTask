@@ -1,6 +1,7 @@
 # ⚡ JustTask
 
 A **free & open-source**, high-impact focused task manager — fast, clean, and zero bloatware. Built by **IJUST-Apps**.
+![intro](socialpost2.png)
 
 ## ✨ Features
 
