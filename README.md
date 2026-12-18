@@ -2,23 +2,17 @@
 
 A **free & open-source**, high-impact focused task manager — fast, clean, and zero bloatware. Built by **IJUST-Apps**.
 
-- 🚫 **No Bloatware**
-- 🚫 **No Background Services or Telemetry**
-- 🚫 **No Ads or Subscriptions**
-
----
-
 ## ✨ Features
 
-- 🔥 **High Impact Focus Mode:** Instantly spotlights the **Top 3** heaviest resource consumers (plus Ranks **4–10**) with live CPU, RAM, and Disk usage so you can spot the problem and kill it in one click.
+- 🔥 **High Impact Focus Mode:** Instantly spotlights the **Top 3** heaviest resource consumers (plus Ranks **4–10**) with live CPU, RAM usage so you can spot the problem and kill it in one click.
 - 🌳 **KillApp Branches Control:** Choose whether to terminate just a **single process PID** or wipe out the **entire app tree** (child processes, helpers, and matching instances) at once.
 - ⚡ **Lite Mode & Full Control:** Switch to **Lite Mode** for a minimal, ultra-fast High Impact view, or use the **All Processes** tab to search, sort (CPU, RAM, Disk, Name), and hide Microsoft system services.
 - 🧹 **One-Click RAM & Junk Cleanup:** Built-in **Clean RAM** working-set optimization and **Clear Junk** temp-file cleaner to free memory and disk space fast.
-- ⏸️ **Freeze & Custom Refresh Rates:** Pick **Low (4s)**, **Normal (1s)**, **High (0.5s)**, or **Paused** auto-refresh—or simply **hold `Ctrl`** to freeze the list while inspecting tasks.
-- 📜 **Live Logs & Hazards History:** Real-time action logs with copy support, plus a **Hazards Report** that tracks your top resource hogs across the last 24 hours, 7 days, and 30 days.
+- ⏸️ **Freeze & Custom Refresh Rates:** control refresh rates and  **hold `Ctrl`** to freeze the list while inspecting tasks.
+- 📜 **Live Logs & Hazards History:** Real-time action logs with copy support, plus a **Hazards Report** that tracks your top resource hogs.
 - 🖥️ **System Tools Launcher:** Quick shortcuts to trusted Windows built-in tools (`dxdiag`, `msinfo32`, and **This PC Properties**).
-- 🎨 **Clean, Customizable UI:** **Dark Mode** and **Light Mode** themes, **Always on Top** pin, **Opacity** slider, **Start with Windows**, and persistent **Save** settings.
-
+- 🎨 **Clean UI:** good design shouldn't be trade-off
+- 🚫 **No Bloatware** 🚫 **No Ads or Subscriptions**
 ---
 
 ## 🚀 Getting Started
